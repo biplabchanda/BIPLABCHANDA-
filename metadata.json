@@ -1,0 +1,5 @@
+{
+  "name": "CricketLive AI",
+  "description": "Real-time cricket scores, match schedules, and venue discovery powered by Gemini AI.",
+  "requestFramePermissions": ["geolocation"]
+}
